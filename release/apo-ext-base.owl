@@ -11,9 +11,9 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:uphenotizer="https://w3id.org/monarch-initiative/uphenotizer#">
     <owl:Ontology rdf:about="https://w3id.org/monarch-initiative/uphenotizer/release/apo-ext-base.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/monarch-initiative/uphenotizer/releases/2026-11-23/apo-ext-base.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/monarch-initiative/uphenotizer/releases/2026-12-28/apo-ext-base.owl"/>
         <terms:title>APO-ext: SGD phenotypes pre-composed from Alliance annotations</terms:title>
-        <owl:versionInfo>2026-11-23</owl:versionInfo>
+        <owl:versionInfo>2026-12-28</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -5499,7 +5499,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to acetic acid.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to acetic acid</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 663 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:15366-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 665 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:15366-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to acetic acid</rdfs:label>
     </owl:Class>
@@ -5722,7 +5722,7 @@
         <obo:IAO_0000115>An increased amount in the level of S-adenosyl-L-methionine.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased S-adenosyl-L-methionine level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 16 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:15414-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 18 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:15414-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of S-adenosyl-L-methionine</rdfs:label>
     </owl:Class>
@@ -5818,7 +5818,7 @@
         <obo:IAO_0000115>An increased amount in the level of ATP.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased ATP level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 15 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:15422-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 16 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:15422-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of ATP</rdfs:label>
     </owl:Class>
@@ -8365,7 +8365,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of adenosine 5&apos;-monophosphate.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 2 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16027-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 4 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16027-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of adenosine 5&apos;-monophosphate</rdfs:label>
     </owl:Class>
@@ -11382,7 +11382,7 @@
         <obo:IAO_0000115>An increased amount in the level of S-adenosyl-L-homocysteine.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased S-adenosyl-L-homocysteine level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 1 SGD phenotype annotation (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:16680-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 2 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:16680-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of S-adenosyl-L-homocysteine</rdfs:label>
     </owl:Class>
@@ -11921,7 +11921,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of methionine.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 92 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16811-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 93 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16811-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of methionine</rdfs:label>
     </owl:Class>
@@ -12048,7 +12048,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of polyphosphate.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 44 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16838-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 45 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16838-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of polyphosphate</rdfs:label>
     </owl:Class>
@@ -12747,7 +12747,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of ergosterol.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 34 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16933-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 35 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:16933-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of ergosterol</rdfs:label>
     </owl:Class>
@@ -19871,7 +19871,7 @@
         <obo:IAO_0000115>An increased amount in the level of copper cation.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased copper cation level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 2 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:23378-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 3 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:23378-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of copper cation</rdfs:label>
     </owl:Class>
@@ -20286,7 +20286,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of chemical entity.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 3411 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:24431-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 3419 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:24431-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of chemical entity</rdfs:label>
     </owl:Class>
@@ -20317,7 +20317,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to chemical entity.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to chemical entity</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 55032 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:24431-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 55039 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:24431-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to chemical entity</rdfs:label>
     </owl:Class>
@@ -20348,7 +20348,7 @@
         <obo:IAO_0000115>An increased amount in the level of chemical entity.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased chemical entity level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 4974 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:24431-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 4982 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:24431-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of chemical entity</rdfs:label>
     </owl:Class>
@@ -20379,7 +20379,7 @@
         <obo:IAO_0000115>Increased resistance of organism to chemical entity.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>decreased sensitivity of organism to chemical entity</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 14046 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:24431-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 14050 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:24431-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased resistance of organism to chemical entity</rdfs:label>
     </owl:Class>
@@ -20663,7 +20663,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of inorganic phosphate.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 4 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:24838-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 5 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:24838-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of inorganic phosphate</rdfs:label>
     </owl:Class>
@@ -20853,7 +20853,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of iron cation.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 2 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:24875-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 3 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:24875-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of iron cation</rdfs:label>
     </owl:Class>
@@ -21899,7 +21899,7 @@
         <obo:IAO_0000115>An increased amount in the level of nickel cation.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased nickel cation level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 38 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:25516-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 39 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:25516-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of nickel cation</rdfs:label>
     </owl:Class>
@@ -22568,7 +22568,7 @@
         <obo:IAO_0000115>An increased amount in the level of reactive oxygen species.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased reactive oxygen species level</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 483 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:26523-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 487 SGD phenotype annotations (e.g. &quot;increased chemical compound accumulation&quot;). Key: CHEBI:26523-abnormallyIncreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased level of reactive oxygen species</rdfs:label>
     </owl:Class>
@@ -23079,7 +23079,7 @@
         <obo:IAO_0000115>Increased resistance of organism to amsacrine.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>decreased sensitivity of organism to amsacrine</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 8 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:2687-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 9 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:2687-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased resistance of organism to amsacrine</rdfs:label>
     </owl:Class>
@@ -27983,7 +27983,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to iron(2+).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to iron(2+)</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 4 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:29033-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 5 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:29033-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to iron(2+)</rdfs:label>
     </owl:Class>
@@ -28332,7 +28332,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to copper(2+).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to copper(2+)</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 24 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:29036-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 25 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:29036-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to copper(2+)</rdfs:label>
     </owl:Class>
@@ -32122,7 +32122,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to echinocandin B.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to echinocandin B</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 8 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:315018-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 11 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:315018-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to echinocandin B</rdfs:label>
     </owl:Class>
@@ -33524,7 +33524,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to metal atom.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to metal atom</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 3418 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:33521-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 3421 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:33521-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to metal atom</rdfs:label>
     </owl:Class>
@@ -33588,7 +33588,7 @@
         <obo:IAO_0000115>Increased resistance of organism to metal atom.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>decreased sensitivity of organism to metal atom</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 708 SGD phenotype annotations (e.g. &quot;increased metal resistance&quot;). Key: CHEBI:33521-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 709 SGD phenotype annotations (e.g. &quot;increased metal resistance&quot;). Key: CHEBI:33521-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased resistance of organism to metal atom</rdfs:label>
     </owl:Class>
@@ -42237,7 +42237,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to cadmium(2+).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to cadmium(2+)</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 424 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:48775-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 425 SGD phenotype annotations (e.g. &quot;decreased metal resistance&quot;). Key: CHEBI:48775-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to cadmium(2+)</rdfs:label>
     </owl:Class>
@@ -43035,7 +43035,7 @@
         <obo:IAO_0000115>Increased resistance of organism to etoposide.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>decreased sensitivity of organism to etoposide</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 3 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:4911-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 4 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:4911-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased resistance of organism to etoposide</rdfs:label>
     </owl:Class>
@@ -44090,7 +44090,7 @@
         <obo:IAO_0000115>Increased resistance of organism to nickel(2+).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>decreased sensitivity of organism to nickel(2+)</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 110 SGD phenotype annotations (e.g. &quot;increased metal resistance&quot;). Key: CHEBI:49786-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 111 SGD phenotype annotations (e.g. &quot;increased metal resistance&quot;). Key: CHEBI:49786-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased resistance of organism to nickel(2+)</rdfs:label>
     </owl:Class>
@@ -49520,7 +49520,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>A decreased amount in the level of zinc cation.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 31 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:63056-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 32 SGD phenotype annotations (e.g. &quot;decreased chemical compound accumulation&quot;). Key: CHEBI:63056-abnormallyDecreasedLevelOfChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased level of zinc cation</rdfs:label>
     </owl:Class>
@@ -51561,7 +51561,7 @@
         <obo:IAO_0000115>Increased resistance of organism to DL-ethionine.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>decreased sensitivity of organism to DL-ethionine</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 5 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:68664-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 6 SGD phenotype annotations (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:68664-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased resistance of organism to DL-ethionine</rdfs:label>
     </owl:Class>
@@ -62170,7 +62170,7 @@
         <obo:IAO_0000115>Decreased resistance of organism to sirolimus.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>increased sensitivity of organism to sirolimus</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 1466 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:9168-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 1467 SGD phenotype annotations (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:9168-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased resistance of organism to sirolimus</rdfs:label>
     </owl:Class>
@@ -63164,7 +63164,7 @@
         <oboInOwl:hasExactSynonym>incomplete mitotic G1 phase</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>mitotic G1 phase arrest</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 137 SGD phenotype annotations (e.g. &quot;arrested cell cycle progression in G1 phase&quot;). Key: GO:0000080-abnormallyArrestedBiologicalProcess</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 140 SGD phenotype annotations (e.g. &quot;arrested cell cycle progression in G1 phase&quot;). Key: GO:0000080-abnormallyArrestedBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>arrested mitotic G1 phase</rdfs:label>
     </owl:Class>
@@ -63195,7 +63195,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Delayed mitotic G1 phase.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 151 SGD phenotype annotations (e.g. &quot;delayed cell cycle progression in G1 phase&quot;). Key: GO:0000080-abnormallyDelayedBiologicalProcess</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 153 SGD phenotype annotations (e.g. &quot;delayed cell cycle progression in G1 phase&quot;). Key: GO:0000080-abnormallyDelayedBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>delayed mitotic G1 phase</rdfs:label>
     </owl:Class>
@@ -65405,7 +65405,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>decreased endocytosis.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 16 SGD phenotype annotations (e.g. &quot;decreased rate endocytosis&quot;). Key: GO:0006897-abnormallyDecreasedRateOfBiologicalProcess</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 20 SGD phenotype annotations (e.g. &quot;decreased rate endocytosis&quot;). Key: GO:0006897-abnormallyDecreasedRateOfBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>decreased endocytosis</rdfs:label>
     </owl:Class>
@@ -66051,7 +66051,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Abnormal chromosome segregation.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 202 SGD phenotype annotations (e.g. &quot;abnormal chromosome segregation&quot;). Key: GO:0007059-abnormalBiologicalProcess</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 204 SGD phenotype annotations (e.g. &quot;abnormal chromosome segregation&quot;). Key: GO:0007059-abnormalBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>abnormal chromosome segregation</rdfs:label>
     </owl:Class>
@@ -68568,7 +68568,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Increased cellular respiration.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 18 SGD phenotype annotations (e.g. &quot;increased rate respiratory metabolism&quot;). Key: GO:0045333-abnormallyIncreasedRateOfBiologicalProcess</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 20 SGD phenotype annotations (e.g. &quot;increased rate respiratory metabolism&quot;). Key: GO:0045333-abnormallyIncreasedRateOfBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>increased cellular respiration</rdfs:label>
     </owl:Class>
@@ -68811,7 +68811,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Lack of import into nucleus.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
-        <rdfs:comment>Pre-composed by uphenotizer from 9 SGD phenotype annotations (e.g. &quot;absent nuclear import&quot;). Key: GO:0051170-abnormalAbsenceOfBiologicalProcess</rdfs:comment>
+        <rdfs:comment>Pre-composed by uphenotizer from 15 SGD phenotype annotations (e.g. &quot;absent nuclear import&quot;). Key: GO:0051170-abnormalAbsenceOfBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>absent import into nucleus</rdfs:label>
     </owl:Class>
@@ -69250,6 +69250,134 @@
         <rdfs:comment>Pre-composed by uphenotizer from 3 SGD phenotype annotations (e.g. &quot;abnormal cell fusion&quot;). Key: GO:0140253-abnormalBiologicalProcess</rdfs:comment>
         <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
         <rdfs:label>abnormal cell-cell fusion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002076 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002076">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2000535"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002162"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_559292"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000001"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000003"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Decreased resistance of organism to S-adenosyl-L-methionine.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>increased sensitivity of organism to S-adenosyl-L-methionine</oboInOwl:hasExactSynonym>
+        <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
+        <rdfs:comment>Pre-composed by uphenotizer from 1 SGD phenotype annotation (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:15414-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
+        <rdfs:label>decreased resistance of organism to S-adenosyl-L-methionine</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002077 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002077">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2000537"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002162"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_559292"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000001"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000003"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Increased resistance of organism to ellipticine.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>decreased sensitivity of organism to ellipticine</oboInOwl:hasExactSynonym>
+        <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
+        <rdfs:comment>Pre-composed by uphenotizer from 1 SGD phenotype annotation (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:4776-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
+        <rdfs:label>increased resistance of organism to ellipticine</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002078 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002078">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2000535"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002162"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_559292"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000001"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000003"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Decreased resistance of organism to DL-ethionine.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>increased sensitivity of organism to DL-ethionine</oboInOwl:hasExactSynonym>
+        <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
+        <rdfs:comment>Pre-composed by uphenotizer from 1 SGD phenotype annotation (e.g. &quot;decreased resistance to chemicals&quot;). Key: CHEBI:68664-abnormallyDecreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
+        <rdfs:label>decreased resistance of organism to DL-ethionine</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002079 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2002079">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/monarch-initiative/entity/PHENOTYPE_2000537"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002162"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_559292"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000001"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0000003"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000468"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Increased resistance of organism to neothyonidioside.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>decreased sensitivity of organism to neothyonidioside</oboInOwl:hasExactSynonym>
+        <oboInOwl:inSubset rdf:resource="https://w3id.org/monarch-initiative/uphenotizer#yeast_phenotype"/>
+        <rdfs:comment>Pre-composed by uphenotizer from 1 SGD phenotype annotation (e.g. &quot;increased resistance to chemicals&quot;). Key: CHEBI:82825-abnormallyIncreasedResistanceOfWholeOrganismToChemicalEntity</rdfs:comment>
+        <rdfs:comment>This class is not intended for use in curation or annotation. Use uPheno classes instead.</rdfs:comment>
+        <rdfs:label>increased resistance of organism to neothyonidioside</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 

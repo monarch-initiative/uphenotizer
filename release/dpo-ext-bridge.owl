@@ -8,9 +8,9 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/monarch-initiative/uphenotizer/release/dpo-ext-bridge.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/monarch-initiative/uphenotizer/releases/2026-11-23/dpo-ext-bridge.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/monarch-initiative/uphenotizer/releases/2026-12-28/dpo-ext-bridge.owl"/>
         <terms:title>DPO-ext: FlyBase phenotypes pre-composed from Alliance annotations: uPheno bridge</terms:title>
-        <owl:versionInfo>2026-11-23</owl:versionInfo>
+        <owl:versionInfo>2026-12-28</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -37788,6 +37788,214 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0046252"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0063787"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0088540"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003366 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003366">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004791"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0079539"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003367 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003367">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004791"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0014325"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0079539"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003368 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003368">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002548"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002976"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0003025"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004064"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003369 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003369">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002902"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002940"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0014249"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0079248"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0079539"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003370 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003370">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004523"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0005069"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003371 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003371">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002844"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002866"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0003006"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004523"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003372 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003372">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0003004"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003373 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003373">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004494"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0005116"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003374 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003374">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004494"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0005116"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003375 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003375">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0035160"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0080010"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0085371"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_9002003"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003376 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003376">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004494"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004523"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003377 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003377">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004494"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0075949"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0085291"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003378 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003378">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002963"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0014351"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003379 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003379">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002963"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003380 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003380">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002963"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0003025"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003381 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003381">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0003163"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004482"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003382 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003382">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002548"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002749"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002902"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0002976"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004481"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003383 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003383">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0003163"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0004482"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0035160"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0063971"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0076675"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003384 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003384">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0082548"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003385 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003385">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0006889"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003386 -->
+
+    <owl:Class rdf:about="https://w3id.org/monarch-initiative/entity/PHENOTYPE_1003386">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0006889"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UPHENO_0086172"/>
     </owl:Class>
 </rdf:RDF>
 

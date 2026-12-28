@@ -1,37 +1,37 @@
 source	source_terms	annotations	chemicals	example_statement	reason
 SGD	APO:0000003|APO:0000110	27507	18	decreased competitive fitness	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000110	7775	8	increased competitive fitness	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000106	7018	81	decreased vegetative growth	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000147	6964	42	increased heat sensitivity	no rule for qualifier/observable
-SGD	APO:0000245|APO:0000106	6279	34	decreased rate vegetative growth	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000106	7026	81	decreased vegetative growth	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000147	6998	42	increased heat sensitivity	no rule for qualifier/observable
+SGD	APO:0000245|APO:0000106	6287	34	decreased rate vegetative growth	no rule for qualifier/observable
 SGD	APO:0000152	6061	3	haploinsufficient	expected qualifier + observable, got 1 term(s)
-SGD	APO:0000002|APO:0000059	5739	12	abnormal vacuolar morphology	no rule for qualifier/observable
-SGD	APO:0000002|APO:0000209	4872	57	abnormal protein/peptide distribution	no rule for qualifier/observable
-SGD	APO:0000112	4522	16	inviable	expected qualifier + observable, got 1 term(s)
+SGD	APO:0000002|APO:0000059	5740	12	abnormal vacuolar morphology	no rule for qualifier/observable
+SGD	APO:0000002|APO:0000209	4925	59	abnormal protein/peptide distribution	no rule for qualifier/observable
+SGD	APO:0000112	4554	16	inviable	expected qualifier + observable, got 1 term(s)
 SGD	APO:0000005|APO:0000309	3973	69	absent respiratory growth	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000083	3864	44	decreased oxidative stress resistance	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000095	3589	43	abnormal chemical compound accumulation	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000215	3358	0	decreased toxin resistance	rule needs a chemical condition and has no fallback
-SGD	APO:0000003|APO:0000316	2950	34	decreased chronological lifespan	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000149	2888	65	increased protein/peptide accumulation	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000215	3359	0	decreased toxin resistance	rule needs a chemical condition and has no fallback
+SGD	APO:0000003|APO:0000316	2952	35	decreased chronological lifespan	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000149	2906	65	increased protein/peptide accumulation	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000080	2325	6	decreased stress resistance	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000317	2258	6	increased replicative lifespan	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000326	2236	2	decreased desiccation resistance	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000149	2228	49	decreased protein/peptide accumulation	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000224	2177	54	increased RNA accumulation	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000149	2232	49	decreased protein/peptide accumulation	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000224	2194	56	increased RNA accumulation	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000143	2132	6	decreased chromosome/plasmid maintenance	no rule for qualifier/observable
 SGD	APO:0000245|APO:0000309	2128	45	decreased rate respiratory growth	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000215	2080	0	increased toxin resistance	rule needs a chemical condition and has no fallback
+SGD	APO:0000004|APO:0000215	2082	0	increased toxin resistance	rule needs a chemical condition and has no fallback
 SGD	APO:0000004|APO:0000083	2078	15	increased oxidative stress resistance	no rule for qualifier/observable
 SGD	APO:0000330	1986	1	haploproficient	expected qualifier + observable, got 1 term(s)
 SGD	APO:0000003|APO:0000091	1855	11	decreased starvation resistance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000204	1843	18	decreased hyperosmotic stress resistance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000147	1732	0	decreased heat sensitivity	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000224	1720	57	decreased RNA accumulation	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000316	1658	22	increased chronological lifespan	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000224	1728	57	decreased RNA accumulation	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000316	1660	22	increased chronological lifespan	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000080	1653	7	increased stress resistance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000085	1621	4	decreased UV resistance	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000131	1576	53	decreased protein/peptide modification	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000131	1587	53	decreased protein/peptide modification	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000309	1552	58	decreased respiratory growth	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000198	1512	12	increased mutation frequency	no rule for qualifier/observable
 SGD	APO:0000097	1484	66	auxotrophy	expected qualifier + observable, got 1 term(s)
@@ -39,30 +39,30 @@ SGD	APO:0000003|APO:0000334	1445	1	decreased innate thermotolerance	no rule for 
 SGD	APO:0000002|APO:0000143	1406	10	abnormal chromosome/plasmid maintenance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000075	1389	6	decreased endocytosis	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000098	1357	41	decreased utilization of carbon source	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000317	1220	20	decreased replicative lifespan	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000317	1222	21	decreased replicative lifespan	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000222	1182	46	increased chemical compound excretion	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000044	1095	2	decreased sporulation efficiency	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000334	1075	0	increased innate thermotolerance	no rule for qualifier/observable
+SGD	APO:0000002|APO:0000055	1003	22	abnormal mitochondrial morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000201	1002	19	decreased acid pH resistance	no rule for qualifier/observable
-SGD	APO:0000002|APO:0000055	999	22	abnormal mitochondrial morphology	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000148	963	10	increased cold sensitivity	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000131	893	36	increased protein/peptide modification	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000148	997	10	increased cold sensitivity	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000131	898	37	increased protein/peptide modification	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000047	857	0	decreased transposable element transposition	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000197	838	1	increased colony sectoring	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000052	808	6	increased cell size	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000197	840	1	increased colony sectoring	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000052	809	6	increased cell size	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000144	752	1	decreased telomere length	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000022	745	23	increased protein activity	no rule for qualifier/observable
-SGD	APO:0000245|APO:0000310	744	39	decreased rate growth in exponential phase	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000022	747	23	increased protein activity	no rule for qualifier/observable
+SGD	APO:0000245|APO:0000310	746	39	decreased rate growth in exponential phase	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000081	735	1	increased killer toxin resistance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000307	734	0	decreased anaerobic growth	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000046	697	0	decreased silencing	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000046	705	0	decreased silencing	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000028	673	10	increased invasive growth	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000159	667	1	decreased biofilm formation	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000052	657	7	decreased cell size	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000041	637	1	decreased sporulation	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000027	616	9	decreased filamentous growth	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000027	614	8	decreased filamentous growth	no rule for qualifier/observable
+SGD	APO:0000002|APO:0000242	610	7	abnormal lipid particle morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000111	610	41	decreased viability	no rule for qualifier/observable
-SGD	APO:0000002|APO:0000242	608	7	abnormal lipid particle morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000193	594	1	decreased resistance to enzymatic treatment	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000335	584	0	decreased size of nucleolus	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000081	577	0	decreased killer toxin resistance	no rule for qualifier/observable
@@ -72,21 +72,21 @@ SGD	APO:0000002|APO:0000212	557	5	abnormal bud morphology	no rule for qualifier/
 SGD	APO:0000246|APO:0000309	548	5	increased rate respiratory growth	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000060	542	4	abnormal colony appearance	no rule for qualifier/observable
 SGD	APO:0000245|APO:0000308	529	7	decreased rate fermentative growth	no rule for qualifier/observable
-SGD	APO:0000002|APO:0000120	472	8	abnormal actin cytoskeleton morphology	no rule for qualifier/observable
+SGD	APO:0000002|APO:0000120	474	8	abnormal actin cytoskeleton morphology	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000051	459	13	abnormal cell shape	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000225	457	0	increased mitotic recombination	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000074	455	16	decreased autophagy	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000105	441	6	abnormal mitochondrial genome maintenance	GO:0000002 is not a current GO biological process
 SGD	APO:0000002|APO:0000050	431	9	abnormal cellular morphology	no rule for qualifier/observable
+SGD	APO:0000002|APO:0000057	424	2	abnormal nuclear morphology	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000270	424	6	abnormal endoplasmic reticulum morphology	no rule for qualifier/observable
-SGD	APO:0000002|APO:0000057	422	2	abnormal nuclear morphology	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000047	409	2	increased transposable element transposition	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000159	408	0	increased biofilm formation	no rule for qualifier/observable
 FB	FBbt:00004751|FBcv:0000061	398	0	wing vein | ectopic	unhandled qualifiers: FBcv:0000061
 SGD	APO:0000002|APO:0000200	378	8	abnormal budding pattern	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000144	363	0	increased telomere length	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000327	354	1	decreased hydrostatic pressure resistance	no rule for qualifier/observable
-SGD	APO:0000002|APO:0000213	344	2	abnormal spindle morphology	no rule for qualifier/observable
+SGD	APO:0000002|APO:0000213	346	2	abnormal spindle morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000087	342	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:SC
 SGD	APO:0000003|APO:0000225	341	4	decreased mitotic recombination	no rule for qualifier/observable
 SGD	APO:0000248|APO:0000255	341	1	increased duration cell cycle progression in G1 phase	no rule for qualifier/observable
@@ -140,10 +140,10 @@ SGD	APO:0000003|APO:0000198	152	10	decreased mutation frequency	no rule for qual
 SGD	APO:0000003|APO:0000082	148	11	decreased osmotic stress resistance	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000096	145	4	increased nutrient utilization	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000276	138	0	increased prion formation	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000127	136	1	decreased nuclear export	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000087	135	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:Polygodial
 SGD	APO:0000003|APO:0000100	134	27	decreased nutrient uptake	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000118	131	0	abnormal nuclear position	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000127	130	1	decreased nuclear export	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000333	130	0	decreased acquired thermotolerance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000029	129	14	decreased pseudohyphal growth	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000032	129	0	absent mating response	no rule for qualifier/observable
@@ -168,14 +168,14 @@ SGD	APO:0000003|APO:0000128	105	3	decreased peroxisomal transport	no rule for qu
 SGD	APO:0000003|APO:0000095	104	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:external pH 5.0
 SGD	APO:0000004|APO:0000204	101	6	increased hyperosmotic stress resistance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000126	98	1	decreased nuclear import	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000074	96	9	increased autophagy	no rule for qualifier/observable
 FB	FBbt:00005397|FBcv:0000059	93	0	embryonic epidermis | dorsal	unhandled qualifiers: FBcv:0000059
 SGD	APO:0000003|APO:0000199	92	2	decreased chitin deposition	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000087	92	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD; pH 2.6
+SGD	APO:0000005|APO:0000224	89	2	absent RNA accumulation	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000297	87	1	abnormal mitochondrial distribution	no rule for qualifier/observable
-SGD	APO:0000005|APO:0000224	87	2	absent RNA accumulation	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000065	85	3	increased flocculation	no rule for qualifier/observable
 FB	FBbt:00004984|FBcv:0000070	83	0	embryonic/first instar larval cuticle | ventral	unhandled qualifiers: FBcv:0000070
-SGD	APO:0000004|APO:0000074	83	9	increased autophagy	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000099	82	16	decreased utilization of nitrogen source	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000029	82	13	increased pseudohyphal growth	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000046	82	1	increased silencing	no rule for qualifier/observable
@@ -186,9 +186,9 @@ SGD	APO:0000245|APO:0000143	78	0	decreased rate chromosome/plasmid maintenance	n
 SGD	APO:0000003|APO:0000025	76	1	decreased axial budding pattern	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000125	76	5	decreased utilization of phosphorus source	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000111	75	10	increased viability	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000337	75	0	increased polyploidy	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000089	73	0	abnormal budding index	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000095	73	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:external pH 5.0
-SGD	APO:0000004|APO:0000337	73	0	increased polyploidy	no rule for qualifier/observable
 FB	FBbt:00000052|FBcv:0000335|FBcv:0000161|FBcv:0000065	72	0	embryo | germline clone | maternal effect | posterior	unhandled qualifiers: FBcv:0000065
 SGD	APO:0000003|APO:0000076	72	1	decreased mitochondrial transport	no rule for qualifier/observable
 SGD	APO:0000246|APO:0000310	72	7	increased rate growth in exponential phase	no rule for qualifier/observable
@@ -255,11 +255,11 @@ SGD	APO:0000004|APO:0000091	38	3	increased starvation resistance	no rule for qua
 SGD	APO:0000005|APO:0000022	38	2	absent protein activity	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000214	37	0	abnormal position of spindle pole body	no rule for qualifier/observable
 FB	FBbt:00000052|FBcv:0000053	36	0	embryo | anterior	unhandled qualifiers: FBcv:0000053
+SGD	APO:0000003|APO:0000039	36	0	decreased meiosis	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000087	36	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:Dichlorophen
 SGD	APO:0000004|APO:0000086	36	0	increased X ray resistance	no rule for qualifier/observable
 FB	FBbt:00110868|FBcv:0000061	35	0	apterous-expressing neuron of the lateral cluster of the thorax | ectopic	unhandled qualifiers: FBcv:0000061
 SGD	APO:0000004|APO:0000271	35	3	increased RNA modification	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000039	34	0	decreased meiosis	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000100	34	8	increased nutrient uptake	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000342	34	1	absent late nucleophagy	no rule for qualifier/observable
 FB	FBbt:00000052|FBcv:0000065	33	0	embryo | posterior	unhandled qualifiers: FBcv:0000065
@@ -278,6 +278,7 @@ SGD	APO:0000248|APO:0000266	31	2	increased duration cell cycle progression in S 
 FB	FBbt:00004326|FBcv:0000061	30	0	wing margin bristle | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004640|FBcv:0000061|FBcv:0000336	30	0	leg | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	GO:0005634|GO:0007283	30	0	nucleus | spermatogenesis	unhandled qualifiers: GO:0007283
+SGD	APO:0000003|APO:0000339	30	2	decreased ribophagy	no rule for qualifier/observable
 SGD	APO:0000246|APO:0000198	30	0	increased rate mutation frequency	no rule for qualifier/observable
 FB	FBbt:00004729|FBcv:0000066	29	0	wing | proximal	unhandled qualifiers: FBcv:0000066
 SGD	APO:0000003|APO:0000087	29	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal urea
@@ -291,24 +292,23 @@ SGD	APO:0000002|APO:0000025	27	0	abnormal axial budding pattern	no rule for qual
 SGD	APO:0000003|APO:0000101	27	1	decreased fermentative metabolism	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000220	27	0	decreased necrotic cell death	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000215	26	1	decreased toxin resistance	chemical condition not mapped to ChEBI: chemical:alamethicin F50
+SGD	APO:0000004|APO:0000336	26	0	increased aneuploidy	no rule for qualifier/observable
 FB	FBbt:00004729|FBcv:0000058	25	0	wing | distal	unhandled qualifiers: FBcv:0000058
 FB	FBbt:00004984|FBcv:0000161|FBcv:0000070	25	0	embryonic/first instar larval cuticle | maternal effect | ventral	unhandled qualifiers: FBcv:0000070
+SGD	APO:0000004|APO:0000209	25	1	increased protein/peptide distribution	no rule for qualifier/observable
 SGD	APO:0000250|APO:0000106	25	2	arrested vegetative growth	no rule for qualifier/observable
 FB	FBbt:00004508|FBcv:0000065	24	0	eye | posterior	unhandled qualifiers: FBcv:0000065
 FB	FBbt:00004645|FBcv:0000061	24	0	leg joint | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004765|FBcv:0000061	24	0	crossvein | ectopic	unhandled qualifiers: FBcv:0000061
 SGD	APO:0000002|APO:0000315	24	0	abnormal plasma membrane morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000288	24	1	decreased adhesion	no rule for qualifier/observable
-SGD	APO:0000003|APO:0000339	24	1	decreased ribophagy	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000102	24	4	increased respiratory metabolism	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000143	24	1	increased chromosome/plasmid maintenance	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000336	24	0	increased aneuploidy	no rule for qualifier/observable
 FB	FBbt:00003029|FBcv:0000061	23	0	adult abdominal segment 5 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004729|FBcv:0000053	23	0	wing | anterior	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00004729|FBcv:0000065	23	0	wing | posterior	unhandled qualifiers: FBcv:0000065
 SGD	APO:0000002|APO:0000243	23	1	abnormal Golgi morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000095	23	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:sorghum juice fermentation medium
-SGD	APO:0000004|APO:0000209	23	1	increased protein/peptide distribution	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000130	23	8	absent small molecule transport	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000308	23	8	absent fermentative growth	no rule for qualifier/observable
 FB	FBbt:00001137|FBcv:0000061	22	0	sensory mother cell | ectopic	unhandled qualifiers: FBcv:0000061
@@ -349,8 +349,8 @@ FB	SO:0000340|FBdv:00005339	18	0	chromosome | third instar larval stage	unhandle
 SGD	APO:0000002|APO:0000037	18	0	abnormal pheromone sensitivity	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000202	18	3	increased alkaline pH resistance	no rule for qualifier/observable
 SGD	APO:0000250|APO:0000310	18	3	arrested growth in exponential phase	no rule for qualifier/observable
-FB	FBbt:00002743|FBcv:0000061	17	0	T1 beard | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004211|FBcv:0000061	17	0	photoreceptor neuron | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00002743|FBcv:0000061	17	0	T1 beard | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00004211|FBcv:0000061	17	0	light-sensitive neuron | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0005814|GO:0007283	17	0	centriole | spermatogenesis	unhandled qualifiers: GO:0007283
 SGD	APO:0000004|APO:0000095	17	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:low nitrogen (SLAD)
 SGD	APO:0000004|APO:0000105	17	0	increased mitochondrial genome maintenance	no rule for qualifier/observable
@@ -359,7 +359,7 @@ FB	FBbt:00000019|FBcv:0000059	16	0	metathoracic segment | dorsal	unhandled quali
 FB	FBbt:00000034|FBcv:0000059	16	0	egg | dorsal	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00000046|FBcv:0000061	16	0	dorsal appendage | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000434|FBcv:0000061	16	0	filzkorper | ectopic	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00001846|FBcv:0000061	16	0	mouth hook | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00001846|FBcv:0000061	16	0	mouth hook | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004761|FBcv:0000061|FBcv:0000336	16	0	wing vein L3 | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005171|FBcv:0000061|FBcv:0000336	16	0	tormogen cell | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	GO:0045202|FBcv:0000061	16	0	synapse | ectopic	unhandled qualifiers: FBcv:0000061
@@ -372,17 +372,16 @@ FB	FBbt:00000092|FBcv:0000061	15	0	primordial germ cell | ectopic	unhandled qual
 FB	FBbt:00004646|FBcv:0000061	15	0	tarsal segment | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005169|FBcv:0000061|FBcv:0000336	15	0	trichogen cell | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 SGD	APO:0000002|APO:0000032	15	0	abnormal mating response	no rule for qualifier/observable
-SGD	APO:0000004|APO:0000095	15	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD
 SGD	APO:0000004|APO:0000095	15	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:nitrogen starvation
+SGD	APO:0000004|APO:0000095	15	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD
 FB	FBbt:00000025|FBcv:0000061|FBcv:0000336	14	0	abdominal segment 4 | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000147|FBcv:0000061|FBcv:0000336	14	0	parasegment 9 | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00001454|FBcv:0000061	14	0	RP2sib neuron | ectopic	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004508|FBcv:0000061	14	0	eye | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00004508|FBcv:0000061	14	0	eye | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004511|FBcv:0000061|FBcv:0000336	14	0	antenna | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004751|FBcv:0000154|FBcv:0000061|FBcv:0000336	14	0	wing vein | cell non-autonomous | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004907|FBcv:0000061|FBcv:0000336	14	0	polar follicle cell | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005201|FBcv:0000061	14	0	ventral denticle belt | ectopic	unhandled qualifiers: FBcv:0000061
-FB	GO:0045495	14	0	pole plasm	GO:0045495 unknown or obsolete in GO
 SGD	APO:0000002|APO:0000026	14	0	abnormal bipolar budding pattern	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000194	14	0	decreased ionizing radiation resistance	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000239	14	2	decreased pexophagy	no rule for qualifier/observable
@@ -397,9 +396,9 @@ FB	FBbt:00004217|FBcv:0000061	13	0	photoreceptor cell R3 | ectopic	unhandled qua
 FB	FBbt:00004219|FBcv:0000061	13	0	photoreceptor cell R4 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004230|FBcv:0000061|FBcv:0000336	13	0	pigment cell | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004323|FBcv:0000061	13	0	wing sensillum | ectopic	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004476|FBcv:0000053	13	0	abdominal tergite | anterior | heat sensitive	unhandled qualifiers: FBcv:0000053
+FB	FBbt:00004476|FBcv:0000053	13	0	abdominal tergite | anterior	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00004907|FBcv:0000061	13	0	polar follicle cell | ectopic	unhandled qualifiers: FBcv:0000061
-FB	GO:0031941|GO:0048477|FBdv:00004886	13	0	filamentous actin | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0031941|GO:0048477	13	0	filamentous actin | oogenesis	unhandled qualifiers: GO:0048477
 SGD	APO:0000002|APO:0000144	13	0	abnormal telomere length	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000119	13	0	decreased size of nucleus	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000087	13	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:CANBEF-13
@@ -436,7 +435,7 @@ FB	FBbt:00004511|FBcv:0000058	11	0	antenna | distal	unhandled qualifiers: FBcv:0
 FB	FBbt:00004663|FBcv:0000061	11	0	prothoracic leg | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004783|FBcv:0000065	11	0	haltere | posterior	unhandled qualifiers: FBcv:0000065
 FB	FBbt:00005058|FBcv:0000061	11	0	pericardial cell | ectopic	unhandled qualifiers: FBcv:0000061
-FB	GO:0005730|GO:0048477|FBdv:00004886	11	0	nucleolus | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0005730|GO:0048477	11	0	nucleolus | oogenesis	unhandled qualifiers: GO:0048477
 SGD	APO:0000003|APO:0000087	11	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:synthetic complete
 SGD	APO:0000003|APO:0000095	11	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:nitrogen starvation
 SGD	APO:0000004|APO:0000075	11	1	increased endocytosis	no rule for qualifier/observable
@@ -453,12 +452,13 @@ FB	FBbt:00003029|FBcv:0000061|FBcv:0000333	10	0	adult abdominal segment 5 | ecto
 FB	FBbt:00004508|FBcv:0000336|FBcv:0000070	10	0	eye | somatic clone | ventral	unhandled qualifiers: FBcv:0000070
 FB	FBbt:00004767|FBcv:0000061	10	0	anterior crossvein | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005177|FBcv:0000061	10	0	chaeta | ectopic	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00057012|GO:0048477|FBdv:00004886	10	0	female germline cell | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00057012|GO:0048477	10	0	female germline cell | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005874|GO:0048477	10	0	microtubule | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0051320|FBcv:0000061	10	0	S phase | ectopic	unhandled qualifiers: FBcv:0000061
 SGD	APO:0000002|APO:0000044	10	0	abnormal sporulation efficiency	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000317	10	0	abnormal replicative lifespan	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000087	10	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:magnesium-limited synthetic medium
+SGD	APO:0000003|APO:0000095	10	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD
 SGD	APO:0000003|APO:0000123	10	0	decreased recovery from pheromone-induced cell cycle arrest	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000218	10	0	decreased redox state	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000266	10	0	decreased cell cycle progression in S phase	no rule for qualifier/observable
@@ -476,10 +476,10 @@ FB	FBbt:00004219|FBcv:0000061|FBcv:0000336	9	0	photoreceptor cell R4 | ectopic |
 FB	FBbt:00004340|FBcv:0000061|FBcv:0000336	9	0	wing hair | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004761|FBcv:0000058	9	0	wing vein L3 | distal	unhandled qualifiers: FBcv:0000058
 FB	FBbt:00004762|FBcv:0000058	9	0	wing vein L4 | distal	unhandled qualifiers: FBcv:0000058
-FB	FBbt:00004866|GO:0048477|FBdv:00004886	9	0	germarium | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00004866|GO:0048477	9	0	germarium | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00004878|FBcv:0000061	9	0	nurse cell | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004878|FBcv:0000061|FBcv:0000335	9	0	nurse cell | ectopic | germline clone	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004894|GO:0048477|FBdv:00004886	9	0	egg chamber | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00004894|GO:0048477	9	0	egg chamber | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00007136|FBcv:0000336|GO:0007283	9	0	male germline cyst | somatic clone | spermatogenesis	unhandled qualifiers: GO:0007283
 SGD	APO:0000003|APO:0000087	9	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YEPD
 SGD	APO:0000004|APO:0000090	9	1	increased metal resistance	chemical condition not mapped to ChEBI: media:minimal medium, SD agar
@@ -496,7 +496,7 @@ FB	FBbt:00003007|FBcv:0000059|FBcv:0000336	8	0	adult head | dorsal | somatic clo
 FB	FBbt:00003007|FBcv:0000336|FBcv:0000070	8	0	adult head | somatic clone | ventral	unhandled qualifiers: FBcv:0000070
 FB	FBbt:00003031|FBcv:0000061	8	0	adult abdominal segment 7 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004133|FBcv:0000061|FBcv:0000336	8	0	interommatidial bristle | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004211|FBcv:0000061|FBcv:0000336	8	0	photoreceptor neuron | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00004211|FBcv:0000061|FBcv:0000336	8	0	light-sensitive neuron | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004296|FBcv:0000061|FBcv:0000336	8	0	sex comb | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004306|FBcv:0000061	8	0	dorsocentral bristle | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004326|FBcv:0000154|FBcv:0000061|FBcv:0000336	8	0	wing margin bristle | cell non-autonomous | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
@@ -508,7 +508,7 @@ FB	FBbt:00004580|FBcv:0000061	8	0	mesonotum | ectopic	unhandled qualifiers: FBcv
 FB	FBbt:00004640|FBcv:0000066|FBcv:0000336	8	0	leg | proximal | somatic clone	unhandled qualifiers: FBcv:0000066
 FB	FBbt:00004663|FBcv:0000061|FBcv:0000333	8	0	prothoracic leg | ectopic | male	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004729|FBcv:0000059|FBcv:0000336	8	0	wing | dorsal | somatic clone	unhandled qualifiers: FBcv:0000059
-FB	FBbt:00004878|GO:0048477|FBdv:00004886	8	0	nurse cell | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00004878|GO:0048477	8	0	nurse cell | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00004905|FBcv:0000061|FBcv:0000336	8	0	border follicle cell | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004936|GO:0007283	8	0	spermatocyte | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	FBbt:00004946|FBcv:0007049	8	0	waste bag | absent	unhandled qualifiers: FBcv:0007049
@@ -517,15 +517,15 @@ FB	FBbt:00005173|FBcv:0000061	8	0	thecogen cell | ectopic	unhandled qualifiers: 
 FB	FBbt:00005378|FBcv:0000061	8	0	wing margin | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005908|FBcv:0000061	8	0	medial longitudinal fascicle | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0005874|GO:0007283	8	0	microtubule | spermatogenesis	unhandled qualifiers: GO:0007283
-FB	GO:0032432|GO:0048477|FBdv:00004886	8	0	actin filament bundle | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
-FB	GO:0098858|GO:0048477|FBdv:00004886|FBcv:0000336	8	0	actin-based cell projection | oogenesis | oogenesis | somatic clone	unhandled qualifiers: GO:0048477
+FB	GO:0032432|GO:0048477	8	0	actin filament bundle | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0098858|GO:0048477|FBcv:0000336	8	0	actin-based cell projection | oogenesis | somatic clone	unhandled qualifiers: GO:0048477
 SGD	APO:0000002|APO:0000274	8	0	abnormal prion state	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000300	8	0	abnormal endoplasmic reticulum distribution	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000087	8	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose, 2 %
-SGD	APO:0000003|APO:0000095	8	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD
 SGD	APO:0000004|APO:0000087	8	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD
 SGD	APO:0000004|APO:0000095	8	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD, 72 h
 SGD	APO:0000004|APO:0000267	8	0	increased entry into G0 (stationary phase)	no rule for qualifier/observable
+SGD	APO:0000004|APO:0000340	8	2	increased reticulophagy	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000037	8	1	absent pheromone sensitivity	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000044	8	0	absent sporulation efficiency	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000085	8	0	absent UV resistance	no rule for qualifier/observable
@@ -580,7 +580,7 @@ FB	FBbt:00004296|FBcv:0000061|FBcv:0000333	6	0	sex comb | ectopic | male	unhandl
 FB	FBbt:00004323|FBcv:0000061|FBcv:0000336	6	0	wing sensillum | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004331|FBcv:0000061	6	0	medial row of triple row of wing sensilla | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004463|FBcv:0000061	6	0	abdominal sternite bristle | ectopic	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004510|FBcv:0000061	6	0	ommatidium | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00004510|FBcv:0000061	6	0	ommatidium | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004583|FBcv:0000061	6	0	scutum | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004640|FBcv:0000058|FBcv:0000061	6	0	leg | distal | ectopic	unhandled qualifiers: FBcv:0000058 FBcv:0000061
 FB	FBbt:00004640|FBcv:0000336|FBcv:0000070	6	0	leg | somatic clone | ventral	unhandled qualifiers: FBcv:0000070
@@ -604,12 +604,12 @@ FB	FBbt:00005215|FBdv:00005289|FBcv:0000063	6	0	chordotonal organ | embryonic st
 FB	FBbt:00005287|GO:0007283	6	0	spermatid cyst | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	FBbt:00005397|FBcv:0000059|FBcv:0000161	6	0	embryonic epidermis | dorsal | maternal effect	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00005599|FBcv:0000335|FBcv:0000065	6	0	embryonic/larval spiracle primordium | germline clone | posterior	unhandled qualifiers: FBcv:0000065
-FB	FBbt:00007137|GO:0048477|FBdv:00004886	6	0	female germline cyst | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00007137|GO:0048477	6	0	female germline cyst | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00100045|FBcv:0000061|FBcv:0000336	6	0	carbon dioxide sensitive neuron | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:10005989|FBcv:0007049	6	0	cystic bulge | absent	unhandled qualifiers: FBcv:0007049
 FB	GO:0000278|FBcv:0000061	6	0	mitotic cell cycle | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0000795|FBcv:0000061	6	0	synaptonemal complex | ectopic	unhandled qualifiers: FBcv:0000061
-FB	GO:0005634|GO:0048477|FBdv:00004886	6	0	nucleus | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0005634|GO:0048477	6	0	nucleus | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005879|GO:0007283	6	0	axonemal microtubule | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0030864|GO:0048477	6	0	cortical actin cytoskeleton | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0031594|FBcv:0000061	6	0	neuromuscular junction | ectopic	unhandled qualifiers: FBcv:0000061
@@ -640,7 +640,7 @@ FB	FBbt:00001685|FBcv:0000061	5	0	embryonic/larval plasmatocyte | ectopic	unhand
 FB	FBbt:00001747|FBcv:0000053	5	0	larval abdominal segment | anterior	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00002921|FBcv:0000061	5	0	abdominal 1 ventral denticle belt | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00003028|FBcv:0000061|FBcv:0000333	5	0	adult abdominal segment 4 | ectopic | male	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004246|FBcv:0000061	5	0	leg sensillum | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00004246|FBcv:0000061	5	0	leg sensillum | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004326|FBcv:0007049|FBcv:0000336	5	0	wing margin bristle | absent | somatic clone	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00004328|FBcv:0000061	5	0	double row of wing sensilla | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004352|FBcv:0000061	5	0	campaniform sensillum of dorsal radius | ectopic	unhandled qualifiers: FBcv:0000061
@@ -659,8 +659,10 @@ FB	FBbt:00005073|FBcv:0000059	5	0	somatic muscle cell | dorsal	unhandled qualifi
 FB	FBbt:00005094|FBcv:0000063	5	0	central nervous system | lateral	unhandled qualifiers: FBcv:0000063
 FB	FBbt:00005179|FBcv:0000059	5	0	macrochaeta | dorsal	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00005183|FBcv:0000061|FBcv:0000336	5	0	campaniform sensillum | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00005201|FBcv:0000061|FBdv:00005289	5	0	ventral denticle belt | ectopic | embryonic stage	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005397|FBcv:0000063	5	0	embryonic epidermis | lateral	unhandled qualifiers: FBcv:0000063
 FB	GO:0005813|GO:0007283|FBcv:0000068	5	0	centrosome | spermatogenesis | increased number	unhandled qualifiers: GO:0007283
+FB	GO:0005886|GO:0048477	5	0	plasma membrane | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0042600|FBcv:0000059|FBcv:0000335	5	0	egg chorion | dorsal | germline clone	unhandled qualifiers: FBcv:0000059
 SGD	APO:0000003|APO:0000087	5	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:synthetic complete medium, SC
 SGD	APO:0000003|APO:0000087	5	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:galactose-containing media
@@ -689,19 +691,19 @@ FB	FBbt:00000052|SO:0000730	4	0	embryo | gap	unhandled qualifiers: SO:0000730
 FB	FBbt:00000093|FBcv:0000059|FBcv:0000161	4	0	ventral midline of embryo | dorsal | maternal effect	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00000155|FBcv:0000053	4	0	embryonic head | anterior	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00000155|FBcv:0000059	4	0	embryonic head | dorsal	unhandled qualifiers: FBcv:0000059
-FB	FBbt:00000157|FBcv:0000059	4	0	embryonic head segment | dorsal | heat sensitive	unhandled qualifiers: FBcv:0000059
+FB	FBbt:00000157|FBcv:0000059	4	0	embryonic head segment | dorsal	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00000165|FBcv:0000061	4	0	embryonic labial segment | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000172|SO:0000730	4	0	embryonic abdominal segment | gap	unhandled qualifiers: SO:0000730
 FB	FBbt:00000180|FBcv:0000061	4	0	embryonic abdominal segment 8 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000180|FBcv:0000061|FBcv:0000161	4	0	embryonic abdominal segment 8 | ectopic | maternal effect	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00000186|FBcv:0000061	4	0	embryonic optic lobe primordium | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00000186|FBcv:0000061	4	0	embryonic optic lobe primordium | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000434|FBcv:0000061|FBcv:0000335|FBcv:0000161	4	0	filzkorper | ectopic | germline clone | maternal effect	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000464|FBcv:0000070	4	0	larval somatic muscle cell | ventral	unhandled qualifiers: FBcv:0000070
 FB	FBbt:00000475|FBcv:0000061	4	0	dorsal acute muscle cell | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000475|FBcv:0000061|FBcv:0000046	4	0	dorsal acute muscle cell | ectopic | precursor	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00000593|FBcv:0000061	4	0	muscle cell of A1-7 dorsal acute muscle 3 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00001259|FBcv:0000061	4	0	larval A-subperineurial glial cell | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00001276|FBcv:0000061	4	0	larval B-subperineurial glial cell | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00001276|FBcv:0000061	4	0	larval B-subperineurial glial cell | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00001399|FBcv:0000061	4	0	neuroblast NB6-4 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00001447|FBcv:0000061|FBcv:0000336	4	0	larval DA1 motor neuron | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00001673|FBcv:0000065	4	0	embryonic/larval dorsal vessel | posterior	unhandled qualifiers: FBcv:0000065
@@ -759,7 +761,7 @@ FB	FBbt:00004762|FBcv:0000066	4	0	wing vein L4 | proximal	unhandled qualifiers: 
 FB	FBbt:00004763|FBcv:0000061	4	0	wing vein L5 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004835|FBcv:0000061	4	0	male terminalia | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004860|FBcv:0000061|FBdv:00005289|FBcv:0000161	4	0	germline cell | ectopic | embryonic stage | maternal effect	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00004873|GO:0048477|FBdv:00004886	4	0	female germline stem cell | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00004873|GO:0048477	4	0	female germline stem cell | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00004875|FBcv:0000061	4	0	germline cyst | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004886|FBcv:0000061	4	0	oocyte | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004910|FBcv:0000053	4	0	stalk follicle cell | anterior	unhandled qualifiers: FBcv:0000053
@@ -780,7 +782,7 @@ FB	FBbt:00005058|FBcv:0000061|FBcv:0000046	4	0	pericardial cell | ectopic | prec
 FB	FBbt:00005064|FBcv:0000061	4	0	melanotic mass | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005113|FBdv:00005369|FBcv:0000061	4	0	neurite | adult stage | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005164|FBcv:0000061	4	0	external sensory organ precursor cell | ectopic	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00005166|FBcv:0000061	4	0	external sensory organ precursor cell IIa | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00005166|FBcv:0000061	4	0	external sensory organ precursor cell IIa | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005167|FBcv:0000061	4	0	external sensory organ precursor cell IIb | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005169|FBcv:0000061	4	0	trichogen cell | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005177|FBcv:0000061|FBcv:0000336	4	0	chaeta | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
@@ -801,7 +803,7 @@ FB	FBbt:00005649|FBcv:0000063	4	0	embryonic somatic muscle cell | lateral	unhand
 FB	FBbt:00005720|FBcv:0000061	4	0	lamina anlage glial cell | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005741|FBcv:0000059	4	0	embryonic head epidermis | dorsal	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00005763|FBcv:0007049|FBdv:00005369	4	0	scolopidial cilium | absent | adult stage	unhandled qualifiers: FBcv:0007049
-FB	FBbt:00005805|FBcv:0000061	4	0	Bolwig organ | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00005805|FBcv:0000061	4	0	Bolwig organ | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005806|FBcv:0000061	4	0	antennal sense organ | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00006009|FBcv:0000154|FBcv:0000061|FBcv:0000336	4	0	eye photoreceptor cell | cell non-autonomous | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00007115|FBcv:0000061|FBdv:00005339	4	0	larval neuroblast | ectopic | third instar larval stage	unhandled qualifiers: FBcv:0000061
@@ -814,12 +816,12 @@ FB	FBbt:00111569|FBcv:0000061	4	0	tergite posterior compartment | ectopic	unhand
 FB	FBbt:01004296|FBcv:0000061	4	0	sex comb tooth | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:10005989|GO:0007283	4	0	cystic bulge | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0000785|GO:0007283	4	0	chromatin | spermatogenesis	unhandled qualifiers: GO:0007283
-FB	GO:0000795|GO:0048477|FBdv:00004886	4	0	synaptonemal complex | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0000795|GO:0048477	4	0	synaptonemal complex | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005739|GO:0048477	4	0	mitochondrion | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005811|FBcv:0000061	4	0	lipid droplet | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0005813|FBcv:0000061	4	0	centrosome | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0005814|FBcv:0000061	4	0	centriole | ectopic	unhandled qualifiers: FBcv:0000061
-FB	GO:0005876|GO:0048477|FBdv:00004886	4	0	spindle microtubule | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0005876|GO:0048477	4	0	spindle microtubule | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005879|FBcv:0000061	4	0	axonemal microtubule | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0005929|FBcv:0007049|FBdv:00005336	4	0	cilium | absent | larval stage	unhandled qualifiers: FBcv:0007049
 FB	GO:0016028|FBcv:0000061|FBcv:0000336	4	0	rhabdomere | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
@@ -829,10 +831,10 @@ FB	GO:0035363|FBcv:0000068|GO:0048477	4	0	histone locus body | increased number 
 FB	GO:0036064|GO:0007283	4	0	ciliary basal body | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0042600|FBcv:0000053	4	0	egg chorion | anterior	unhandled qualifiers: FBcv:0000053
 FB	GO:0042641|GO:0048477	4	0	actomyosin | oogenesis	unhandled qualifiers: GO:0048477
-FB	GO:0045495|FBcv:0000161	4	0	pole plasm | maternal effect	GO:0045495 unknown or obsolete in GO
 FB	GO:0060170|GO:0007283	4	0	ciliary membrane | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0070864|GO:0007283	4	0	sperm individualization complex | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:1903561|FBcv:0007049|FBdv:00005289	4	0	extracellular vesicle | absent | embryonic stage	unhandled qualifiers: FBcv:0007049
+FB	SO:0000340|FBcv:0000333|FBdv:00005339	4	0	chromosome | male | third instar larval stage	unhandled head term prefix SO
 FB	SO:0000340|FBdv:00005289|FBcv:0000164	4	0	chromosome | embryonic stage | paternal effect	unhandled head term prefix SO
 SGD	APO:0000002|APO:0000022	4	1	abnormal protein activity	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000101	4	0	abnormal fermentative metabolism	no rule for qualifier/observable
@@ -849,8 +851,8 @@ SGD	APO:0000003|APO:0000257	4	0	decreased cell cycle progression through the G2/
 SGD	APO:0000003|APO:0000300	4	0	decreased endoplasmic reticulum distribution	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000024	4	1	increased budding	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000087	4	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:nitrogen-limiting medium, 0.25% NH4
-SGD	APO:0000004|APO:0000087	4	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YNB
 SGD	APO:0000004|APO:0000087	4	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol, 4 %
+SGD	APO:0000004|APO:0000087	4	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YNB
 SGD	APO:0000004|APO:0000095	4	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:nonfermentable carbon source
 SGD	APO:0000004|APO:0000095	4	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose
 SGD	APO:0000004|APO:0000095	4	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:SD + Am
@@ -910,9 +912,11 @@ FB	FBbt:00004747|FBcv:0000065	3	0	alar lobe | posterior	unhandled qualifiers: FB
 FB	FBbt:00004783|FBcv:0007049	3	0	haltere | absent	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00004791|FBcv:0000061	3	0	abdominal tergite 2 | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00004844|FBcv:0000061	3	0	cercus | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00004861|FBcv:0000335|GO:0048477|FBcv:0000793	3	0	germline stem cell | germline clone | oogenesis | progressive	unhandled qualifiers: GO:0048477
 FB	FBbt:00004873|FBcv:0007049|FBcv:0000335	3	0	female germline stem cell | absent | germline clone	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00004894|GO:0048477|FBcv:0000336	3	0	egg chamber | oogenesis | somatic clone	unhandled qualifiers: GO:0048477
 FB	FBbt:00004899|GO:0048477|FBcv:0000793|FBcv:0000336	3	0	ovarian basement membrane | oogenesis | progressive | somatic clone	unhandled qualifiers: GO:0048477
+FB	FBbt:00004903|GO:0048477|FBcv:0000793|FBcv:0000336	3	0	follicle stem cell | oogenesis | progressive | somatic clone	unhandled qualifiers: GO:0048477
 FB	FBbt:00004906|GO:0048477|FBcv:0000336	3	0	centripetal follicle cell | oogenesis | somatic clone	unhandled qualifiers: GO:0048477
 FB	FBbt:00004970|FBcv:0000053|FBcv:0000059	3	0	cuticle | anterior | dorsal	unhandled qualifiers: FBcv:0000053 FBcv:0000059
 FB	FBbt:00004980|FBcv:0000061	3	0	larval dorsal hair | ectopic	unhandled qualifiers: FBcv:0000061
@@ -935,7 +939,6 @@ FB	FBbt:00067064|FBcv:0000061|FBcv:0000336	3	0	adult olfactory receptor neuron G
 FB	FBbt:00111562|FBcv:0000059|FBcv:0000336	3	0	wing blade anterior compartment | dorsal | somatic clone	unhandled qualifiers: FBcv:0000059
 FB	GO:0005634|FBcv:0000061|FBcv:0000334	3	0	nucleus | ectopic | female	unhandled qualifiers: FBcv:0000061
 FB	GO:0005819|FBcv:0000061	3	0	spindle | ectopic	unhandled qualifiers: FBcv:0000061
-FB	GO:0005886|GO:0048477	3	0	plasma membrane | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005918|FBcv:0000061|FBdv:00005334	3	0	septate junction | ectopic | embryonic stage 16	unhandled qualifiers: FBcv:0000061
 FB	GO:0005930|FBcv:0007049|FBdv:00005369	3	0	axoneme | absent | adult stage	unhandled qualifiers: FBcv:0007049
 FB	GO:0032432|FBcv:0000061|FBcv:0000336	3	0	actin filament bundle | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
@@ -944,14 +947,15 @@ FB	GO:0035869|FBcv:0007049|FBdv:00005369	3	0	ciliary transition zone | absent | 
 FB	GO:0035869|GO:0007283	3	0	ciliary transition zone | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0042600|FBcv:0000061	3	0	egg chorion | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	GO:1990385|GO:0007283	3	0	meiotic spindle midzone | spermatogenesis	unhandled qualifiers: GO:0007283
-FB	SO:0000340|FBdv:00004886|FBcv:0000793	3	0	chromosome | oogenesis | progressive	unhandled head term prefix SO
 FB	SO:0000340|GO:0007283	3	0	chromosome | spermatogenesis	unhandled qualifiers: GO:0007283
-FB	SO:0000340|GO:0048477|FBdv:00004886	3	0	chromosome | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	SO:0000340|GO:0048477	3	0	chromosome | oogenesis	unhandled qualifiers: GO:0048477
+FB	SO:0000340|GO:0048477|FBcv:0000793	3	0	chromosome | oogenesis | progressive	unhandled qualifiers: GO:0048477
 SGD	APO:0000002|APO:0000087	3	1	abnormal resistance to chemicals	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000087	3	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:respiratory growth media
 SGD	APO:0000003|APO:0000087	3	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose-containing media
 SGD	APO:0000003|APO:0000087	3	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:fructose containing media
 SGD	APO:0000003|APO:0000087	3	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YEPG
+SGD	APO:0000003|APO:0000087	3	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:SD-Met
 SGD	APO:0000003|APO:0000090	3	1	decreased metal resistance	chemical condition not mapped to ChEBI: media:galactose, 2 %
 SGD	APO:0000003|APO:0000095	3	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD, 72 h
 SGD	APO:0000003|APO:0000095	3	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose addition
@@ -978,6 +982,7 @@ SGD	APO:0000004|APO:0000145	3	0	increased oxidative phosphorylation	no rule for 
 SGD	APO:0000004|APO:0000239	3	0	increased pexophagy	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000204	3	2	absent hyperosmotic stress resistance	no rule for qualifier/observable
 SGD	APO:0000005|APO:0000213	3	0	absent spindle morphology	no rule for qualifier/observable
+SGD	APO:0000095	3	2	chemical compound accumulation	expected qualifier + observable, got 1 term(s)
 FB	FBbt:00000003|FBcv:0000070	2	0	segment | ventral	unhandled qualifiers: FBcv:0000070
 FB	FBbt:00000004|FBcv:0000059|FBcv:0000065	2	0	head | dorsal | posterior	unhandled qualifiers: FBcv:0000059 FBcv:0000065
 FB	FBbt:00000004|FBcv:0000059|FBcv:0000336	2	0	head | dorsal | somatic clone	unhandled qualifiers: FBcv:0000059
@@ -1349,7 +1354,7 @@ FB	FBbt:00004866|FBcv:0000053	2	0	germarium | anterior	unhandled qualifiers: FBc
 FB	FBbt:00004873|FBcv:0000154|FBcv:0000068|GO:0048477|FBcv:0000336	2	0	female germline stem cell | cell non-autonomous | increased number | oogenesis | somatic clone	unhandled qualifiers: GO:0048477
 FB	FBbt:00004886|FBcv:0000142	2	0	oocyte | anterior posterior gradient	unhandled qualifiers: FBcv:0000142
 FB	FBbt:00004886|FBcv:0007049	2	0	oocyte | absent	unhandled qualifiers: FBcv:0007049
-FB	FBbt:00004886|GO:0048477|FBdv:00004886	2	0	oocyte | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00004886|GO:0048477	2	0	oocyte | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00004889|GO:0048477	2	0	karyosome | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00004894|FBcv:0000053|FBcv:0000336	2	0	egg chamber | anterior | somatic clone	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00004894|FBcv:0000335|GO:0048477	2	0	egg chamber | germline clone | oogenesis	unhandled qualifiers: GO:0048477
@@ -1399,6 +1404,7 @@ FB	FBbt:00005084|FBcv:0000061	2	0	muscle founder cell | ectopic	unhandled qualif
 FB	FBbt:00005089|FBcv:0000061	2	0	muscle attachment site | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005091|FBcv:0000061|FBdv:00005289	2	0	apodeme | ectopic | embryonic stage	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005100|FBcv:0000061	2	0	tract | ectopic	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00005104|FBcv:0007049|FBdv:00005289	2	0	connective | absent | embryonic stage	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00005105|FBcv:0000061	2	0	nerve | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005106|FBdv:00005336|FBcv:0000063	2	0	neuron | larval stage | lateral	unhandled qualifiers: FBcv:0000063
 FB	FBbt:00005113|FBdv:00005369|FBcv:0000061|FBcv:0000334|FBcv:0000336	2	0	neurite | adult stage | ectopic | female | somatic clone	unhandled qualifiers: FBcv:0000061
@@ -1437,7 +1443,6 @@ FB	FBbt:00005185|FBcv:0000061	2	0	basiconic sensillum | ectopic	unhandled qualif
 FB	FBbt:00005200|FBcv:0000061|FBcv:0000335	2	0	denticle | ectopic | germline clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005201|FBcv:0000053	2	0	ventral denticle belt | anterior	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00005201|FBcv:0000061|FBcv:0000335|FBcv:0000161	2	0	ventral denticle belt | ectopic | germline clone | maternal effect	unhandled qualifiers: FBcv:0000061
-FB	FBbt:00005201|FBcv:0000061|FBdv:00005289	2	0	ventral denticle belt | ectopic | embryonic stage	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005201|FBcv:0007049|FBdv:00005336	2	0	ventral denticle belt | absent | larval stage	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00005215|FBcv:0000061|FBdv:00005289	2	0	chordotonal organ | ectopic | embryonic stage	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005215|FBcv:0000070	2	0	chordotonal organ | ventral	unhandled qualifiers: FBcv:0000070
@@ -1450,6 +1455,7 @@ FB	FBbt:00005378|FBcv:0000053|FBcv:0000061|FBcv:0000336	2	0	wing margin | anteri
 FB	FBbt:00005378|FBcv:0000053|FBcv:0000336	2	0	wing margin | anterior | somatic clone	unhandled qualifiers: FBcv:0000053
 FB	FBbt:00005378|FBcv:0000058	2	0	wing margin | distal	unhandled qualifiers: FBcv:0000058
 FB	FBbt:00005378|FBcv:0000061|FBcv:0000065	2	0	wing margin | ectopic | posterior	unhandled qualifiers: FBcv:0000061 FBcv:0000065
+FB	FBbt:00005378|FBcv:0000154|FBcv:0000061|FBcv:0000336	2	0	wing margin | cell non-autonomous | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00005397|FBcv:0000053|FBcv:0000059	2	0	embryonic epidermis | anterior | dorsal	unhandled qualifiers: FBcv:0000053 FBcv:0000059
 FB	FBbt:00005397|FBcv:0000059|FBcv:0000335	2	0	embryonic epidermis | dorsal | germline clone	unhandled qualifiers: FBcv:0000059
 FB	FBbt:00005397|FBcv:0000065	2	0	embryonic epidermis | posterior	unhandled qualifiers: FBcv:0000065
@@ -1476,9 +1482,12 @@ FB	FBbt:00006009|FBdv:00007001|FBcv:0000061|FBcv:0000336	2	0	eye photoreceptor c
 FB	FBbt:00007005|GO:0048477	2	0	epithelium | oogenesis	unhandled qualifiers: GO:0048477
 FB	FBbt:00007021|FBcv:0000061	2	0	embryonic/larval oenocyte precursor | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00007042|FBcv:0000061|FBcv:0000336	2	0	enterocyte | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00007084|FBcv:0007049|FBdv:00005289	2	0	commissure | absent | embryonic stage	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00007115|FBcv:0000061|FBcv:0000068	2	0	larval neuroblast | ectopic | increased number	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00007115|FBcv:0000061|FBcv:0000336	2	0	larval neuroblast | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00007115|FBcv:0000061|FBcv:0000336|FBcv:0000068	2	0	larval neuroblast | ectopic | somatic clone | increased number	unhandled qualifiers: FBcv:0000061
+FB	FBbt:00007137|FBcv:0000335|GO:0048477	2	0	female germline cyst | germline clone | oogenesis	unhandled qualifiers: GO:0048477
+FB	FBbt:00007137|FBcv:0000335|GO:0048477|FBcv:0000793	2	0	female germline cyst | germline clone | oogenesis | progressive	unhandled qualifiers: GO:0048477
 FB	FBbt:00007426|FBcv:0000061|FBdv:00005289	2	0	fascicle | ectopic | embryonic stage	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00011929|FBcv:0007049|FBdv:00005289	2	0	embryonic/larval mushroom body | absent | embryonic stage	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00015407|FBcv:0007049	2	0	vertical lobe of adult mushroom body | absent	unhandled qualifiers: FBcv:0007049
@@ -1487,6 +1496,8 @@ FB	FBbt:00017003|FBcv:0000061	2	0	visceral tracheal branch primordium | ectopic	
 FB	FBbt:00047162|FBcv:0007049	2	0	hindgut boundary cell | absent	unhandled qualifiers: FBcv:0007049
 FB	FBbt:00048272|FBcv:0000061	2	0	wing margin mechanosensory bristle | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00049508|FBcv:0007049	2	0	adult mushroom body astrocyte-like glial cell | absent	unhandled qualifiers: FBcv:0007049
+FB	FBbt:00057012|FBcv:0000335|GO:0048477|FBcv:0000793	2	0	female germline cell | germline clone | oogenesis | progressive	unhandled qualifiers: GO:0048477
+FB	FBbt:00057012|GO:0048477|FBcv:0000336	2	0	female germline cell | oogenesis | somatic clone	unhandled qualifiers: GO:0048477
 FB	FBbt:00058142|FBcv:0000061|FBcv:0000068	2	0	larval circulating hemocyte | ectopic | increased number	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00100100|FBcv:0000061	2	0	Rh5 photoreceptor of Bolwig organ | ectopic	unhandled qualifiers: FBcv:0000061
 FB	FBbt:00100112|FBcv:0000061	2	0	Rh6 photoreceptor of Bolwig organ | ectopic	unhandled qualifiers: FBcv:0000061
@@ -1510,8 +1521,9 @@ FB	FBbt:02000003|FBcv:0000061	2	0	photoreceptor cell R8 of yellow ommatidium | e
 FB	FBbt:02000006|FBcv:0000061|FBcv:0000336	2	0	photoreceptor cell R7 of pale ommatidium | ectopic | somatic clone	unhandled qualifiers: FBcv:0000061
 FB	GO:0000228|GO:0007283	2	0	nuclear chromosome | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0000278|FBcv:0000053|FBdv:00005289	2	0	mitotic cell cycle | anterior | embryonic stage	unhandled qualifiers: FBcv:0000053
-FB	GO:0000775|GO:0048477|FBdv:00004886	2	0	chromosome, centromeric region | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0000775|GO:0048477	2	0	chromosome, centromeric region | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0000930|GO:0048477	2	0	gamma-tubulin complex | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0001725|GO:0048477	2	0	stress fiber | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005604|FBcv:0000061	2	0	basement membrane | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0005634|FBcv:0000061	2	0	nucleus | ectopic | heat sensitive	unhandled qualifiers: FBcv:0000061
 FB	GO:0005634|FBcv:0000061|FBdv:00005306|FBcv:0000161	2	0	nucleus | ectopic | embryonic stage 4 | maternal effect	unhandled qualifiers: FBcv:0000061
@@ -1524,6 +1536,7 @@ FB	GO:0005770|FBcv:0000335|GO:0048477	2	0	late endosome | germline clone | oogen
 FB	GO:0005771|FBcv:0007049|FBdv:00005336	2	0	multivesicular body | absent | larval stage	unhandled qualifiers: FBcv:0007049
 FB	GO:0005794|FBcv:0000335|GO:0048477	2	0	Golgi apparatus | germline clone | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005795|FBcv:0000061	2	0	Golgi stack | ectopic	unhandled qualifiers: FBcv:0000061
+FB	GO:0005811|GO:0048477	2	0	lipid droplet | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005813|FBcv:0000061|FBcv:0000335	2	0	centrosome | ectopic | germline clone	unhandled qualifiers: FBcv:0000061
 FB	GO:0005813|GO:0048477	2	0	centrosome | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0005814|FBcv:0007049|FBcv:0000333	2	0	centriole | absent | male	unhandled qualifiers: FBcv:0007049
@@ -1558,19 +1571,21 @@ FB	GO:0042995|GO:0048477	2	0	cell projection | oogenesis	unhandled qualifiers: G
 FB	GO:0043005|FBdv:00005369|FBcv:0000061	2	0	neuron projection | adult stage | ectopic	unhandled qualifiers: FBcv:0000061
 FB	GO:0045169|FBcv:0000335|GO:0048477	2	0	fusome | germline clone | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0045169|GO:0048477	2	0	fusome | oogenesis	unhandled qualifiers: GO:0048477
-FB	GO:0045495|FBcv:0000335	2	0	pole plasm | germline clone	GO:0045495 unknown or obsolete in GO
 FB	GO:0060170|FBcv:0007049|FBdv:00005369	2	0	ciliary membrane | absent | adult stage	unhandled qualifiers: FBcv:0007049
 FB	GO:0070865|GO:0007283	2	0	investment cone | spermatogenesis	unhandled qualifiers: GO:0007283
 FB	GO:0072686|GO:0048477	2	0	mitotic spindle | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0072687|GO:0048477	2	0	meiotic spindle | oogenesis	unhandled qualifiers: GO:0048477
 FB	GO:0097540|FBcv:0007049	2	0	axonemal central pair | absent	unhandled qualifiers: FBcv:0007049
-FB	GO:0098858|GO:0048477|FBdv:00004886	2	0	actin-based cell projection | oogenesis | oogenesis	unhandled qualifiers: GO:0048477
+FB	GO:0098858|GO:0048477	2	0	actin-based cell projection | oogenesis	unhandled qualifiers: GO:0048477
+FB	SO:0000340|FBcv:0000068	2	0	chromosome | increased number	unhandled head term prefix SO
+FB	SO:0000340|FBcv:0000164	2	0	chromosome | paternal effect	unhandled head term prefix SO
 FB	SO:0000340|FBcv:0000335|FBcv:0000161|FBdv:00005290	2	0	chromosome | germline clone | maternal effect | pre-blastoderm stage	unhandled head term prefix SO
 FB	SO:0000340|FBdv:00005283	2	0	chromosome | oogenesis stage S14	unhandled head term prefix SO
 FB	SO:0000340|FBdv:00005290	2	0	chromosome | pre-blastoderm stage	unhandled head term prefix SO
 FB	SO:0000340|FBdv:00005306|FBcv:0000335	2	0	chromosome | embryonic stage 4 | germline clone	unhandled head term prefix SO
 FB	SO:0000340|FBdv:00005306|FBcv:0000335|FBcv:0000161	2	0	chromosome | embryonic stage 4 | germline clone | maternal effect	unhandled head term prefix SO
 FB	SO:0000340|FBdv:00005336|FBcv:0000068	2	0	chromosome | larval stage | increased number	unhandled head term prefix SO
+FB	SO:0000340|FBdv:00005369|FBcv:0000333	2	0	chromosome | adult stage | male	unhandled head term prefix SO
 SGD	APO:0000002|APO:0000030	2	0	abnormal lifespan	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000063	2	0	abnormal colony size	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000130	2	1	abnormal small molecule transport	no rule for qualifier/observable
@@ -1581,15 +1596,15 @@ SGD	APO:0000002|APO:0000276	2	0	abnormal prion formation	no rule for qualifier/o
 SGD	APO:0000002|APO:0000336	2	0	abnormal aneuploidy	no rule for qualifier/observable
 SGD	APO:0000002|APO:0000338	2	0	abnormal micronucleophagy	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000073	2	0	decreased intracellular transport	no rule for qualifier/observable
+SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD plus sorbitol, 0.6 M
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPE medium
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:pH 7.5
-SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol-lactate
-SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD plus sorbitol, 0.6 M
-SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD plates
-SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD plate
-SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:Honokiol
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:iron-deficient medium
+SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD plate
+SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD plates
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YNB
+SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol-lactate
+SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:Honokiol
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose-containing
 SGD	APO:0000003|APO:0000087	2	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:galactose-containing
@@ -1607,6 +1622,7 @@ SGD	APO:0000003|APO:0000095	2	1	decreased chemical compound accumulation	chemica
 SGD	APO:0000003|APO:0000095	2	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:sucrose, 100 mM
 SGD	APO:0000003|APO:0000095	2	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:fructose, 2 %
 SGD	APO:0000003|APO:0000095	2	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 10 %
+SGD	APO:0000003|APO:0000095	2	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:phosphate rich
 SGD	APO:0000003|APO:0000132	2	0	decreased RNA localization	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000212	2	0	decreased bud morphology	no rule for qualifier/observable
 SGD	APO:0000003|APO:0000221	2	0	decreased septum formation	no rule for qualifier/observable
@@ -1617,17 +1633,17 @@ SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condi
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal medium with glutamate (0.1%) as nitrogen source
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol-containing media, 2 %
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:SD-complete
-SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:Phenylglyoxal
-SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose, 2.0 %
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPG
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:cysteine, 100 μM
+SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: chemical:Phenylglyoxal
+SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose, 2.0 %
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol
 SGD	APO:0000004|APO:0000087	2	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose, 0.1 %
 SGD	APO:0000004|APO:0000090	2	1	increased metal resistance	chemical condition not mapped to ChEBI: media:complete minimal
 SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:minimal medium
 SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPGal, 2%
-SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:2% glucose
 SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:Al3+ supplemented, low-pH, low-phosphate (LPP) medium
+SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:2% glucose
 SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPGal
 SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:low nitrogen
 SGD	APO:0000004|APO:0000095	2	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:GlcNAc, 0.5 %
@@ -1648,7 +1664,6 @@ SGD	APO:0000246|APO:0000222	2	1	increased rate chemical compound excretion	no ru
 SGD	APO:0000246|APO:0000224	2	1	increased rate RNA accumulation	no rule for qualifier/observable
 SGD	APO:0000246|APO:0000337	2	1	increased rate polyploidy	no rule for qualifier/observable
 SGD	APO:0000248|APO:0000074	2	1	increased duration autophagy	no rule for qualifier/observable
-SGD	APO:0000248|APO:0000209	2	0	increased duration protein/peptide distribution	no rule for qualifier/observable
 SGD	APO:0000248|APO:0000258	2	0	increased duration cell cycle progression in M phase	no rule for qualifier/observable
 SGD	APO:0000248|APO:0000269	2	1	increased duration cell cycle progression through the G1/S phase transition	no rule for qualifier/observable
 SGD	APO:0000249|APO:0000087	2	1	delayed resistance to chemicals	no rule for qualifier/observable
@@ -1657,41 +1672,41 @@ SGD	APO:0000251|APO:0000224	2	0	premature RNA accumulation	no rule for qualifier
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:respiratory media
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:low pH, ph 4.5
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal media with L-proline
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:on nonfermentable medium (YPEG)
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPGal, 2%
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon source, 2% glycerol
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose to acetate shift
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:oleate, 500 uM
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal SD medium
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:palmitate, 125 uM
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:media contained 400 mM Na+ and 2 mM K+
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:on acetate carbon source
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:complex medium
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:liquid medium
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal medium
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPGal, 2%
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose to acetate shift
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:high osmolarity medium
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:on nonfermentable medium (YPEG)
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon sources, glycerol and lactate
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon source, glycerol
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:16.7 mM urea as a nitrogen source, supplemented with 300 mM proline
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:amino acid starvation
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:iron-deficient conditions
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol-containing media
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPGE
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:acidified medium, pH 5.5
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose, 2.0 %
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon source, 2% glycerol
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:SD
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:media contained 400 mM Na+ and 2 mM K+
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:amino acid starvation
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:oleate-containing media, 0.1 %
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:acidified medium, pH 5.5
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPGE
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:(SD)-complete
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:ethanolamine-containing
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:SD
+SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:glucose, 2.0 %
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD with 0.03% palmitic acid
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPAD
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPD with 500 μM palmitic acid
-SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:(SD)-complete
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal media
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:SC-0.2% glucose
 SGD	APO:0000003|APO:0000087	1	1	decreased resistance to chemicals	chemical condition not mapped to ChEBI: media:YNBGO
 SGD	APO:0000003|APO:0000090	1	1	decreased metal resistance	chemical condition not mapped to ChEBI: media:nonfermentable carbon source
-SGD	APO:0000003|APO:0000090	1	1	decreased metal resistance	chemical condition not mapped to ChEBI: media:complete minimal
 SGD	APO:0000003|APO:0000090	1	1	decreased metal resistance	chemical condition not mapped to ChEBI: media:YPD
+SGD	APO:0000003|APO:0000090	1	1	decreased metal resistance	chemical condition not mapped to ChEBI: media:complete minimal
 SGD	APO:0000003|APO:0000090	1	1	decreased metal resistance	chemical condition not mapped to ChEBI: media:pH 6.0
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD supplemented with MnCl2, 5 - 100 uM
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD supplemented with ZnCl2, 750 uM
@@ -1699,22 +1714,22 @@ SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemica
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD supplemented with CuSO4, 2 mM
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YEPD media supplemented with palmitoleic acid
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YEPD media supplemented with oleic acid
-SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:both fermentable and nonfermentable carbon sources
+SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose stimulation of nutrient-starved cells
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose carbon source
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:magnesium-replete conditions
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD + 50 mM KCl
+SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:both fermentable and nonfermentable carbon sources
+SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:aerobic conditions
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:iron-deficient conditions
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose supplemented YPD
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPGal
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:low-metal minimal medium
-SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 0.5 %
-SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 5 %
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose-containing nitrogen starvation media
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:minimal media
-SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:aerobic conditions
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:synthetic dextrose (SD)
-SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose stimulation of nutrient-starved cells
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:nitrogen-limited
+SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 0.5 %
+SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 5 %
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:SMM
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: chemical:N-carbamoylaspartate(2-)
 SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemical condition not mapped to ChEBI: media:SD + Am
@@ -1724,54 +1739,55 @@ SGD	APO:0000003|APO:0000095	1	1	decreased chemical compound accumulation	chemica
 SGD	APO:0000004|APO:0000036	1	1	increased pheromone production	no rule for qualifier/observable
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:solid YPG medium
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:low pH, ph 4.5
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:media supplemented with Tween 80
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol carbon source
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:inositol-free medium
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon source, 2% glycerol
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:leucine-supplemented SD medium
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:uracil-free SC plates
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:high osmolarity medium
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YPGal
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:respiratory growth media
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YEPD
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:oleate-containing media, 0.1 %
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YEPGE
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal urea
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:minimal ammonia
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:media supplemented with Tween 80
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:glycerol carbon source
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon source, 2% glycerol
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:uracil-free SC plates
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YEPGE
-SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:oleate-containing media, 0.1 %
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YP glycerol
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:YEPD
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:SC-Trp
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:nonfermentable carbon source
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:SD
 SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:lipid-free (minimal)
+SGD	APO:0000004|APO:0000087	1	1	increased resistance to chemicals	chemical condition not mapped to ChEBI: media:SD-Met
 SGD	APO:0000004|APO:0000090	1	1	increased metal resistance	chemical condition not mapped to ChEBI: media:minimal medium
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:low pH, ph 4.5
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YPD supplemented with MnCl2, 15 - 25 uM
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose stimulation of nutrient-starved cells
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:galactose-containing, iron-rich media
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose stimulation of nutrient-starved cells
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose stimulated
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:magnesium-replete conditions
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:16.7 mM urea as a nitrogen source, supplemented with 200 mM Proline
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:media supplemented with ergosterol and Tween 80
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glyerol/lactate carbon source
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:potassium-starved cells treated with RbCl (0.2mM)
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:rich medium
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:MMGluc medium (sterol-free), with terbinafine added to inhibit sterol biosynthesis, 30 ug/ml
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:phosphate starvation
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:medium containing a complex mix of fermentation inhibitors
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:SD
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:MMGluc medium (sterol-free), with terbinafine added to inhibit sterol biosynthesis, 30 ug/ml
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:aerobic conditions
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:minimal medium with 2% sorbitol
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose supplemented YPD
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:low-metal minimal medium
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 5 %
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:SC
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:YNB high C/N
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:aerobic conditions
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:SD
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:sulfur-starvation
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose stimulated
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:glucose, 5 %
+SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:minimal medium supplemented with 100 μm pantothenic acid
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: chemical:4alpha-Methylfecosterol
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:D-glucose, 0.1 %
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:ethanol, 2 %
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:minimal defined medium + glucose, 2 %
-SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:minimal medium supplemented with 100 μm pantothenic acid
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:oleate
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:ethanol
 SGD	APO:0000004|APO:0000095	1	1	increased chemical compound accumulation	chemical condition not mapped to ChEBI: media:fructose, 2 %
