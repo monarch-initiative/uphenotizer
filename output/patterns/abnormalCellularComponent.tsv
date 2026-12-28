@@ -34,13 +34,13 @@ http://purl.obolibrary.org/obo/GO_0005643	http://purl.obolibrary.org/obo/UPHENO_
 http://purl.obolibrary.org/obo/GO_0005652	
 http://purl.obolibrary.org/obo/GO_0005654	
 http://purl.obolibrary.org/obo/GO_0005681	
-http://purl.obolibrary.org/obo/GO_0005694	
 http://purl.obolibrary.org/obo/GO_0005700	
 http://purl.obolibrary.org/obo/GO_0005701	
 http://purl.obolibrary.org/obo/GO_0005702	
 http://purl.obolibrary.org/obo/GO_0005703	
 http://purl.obolibrary.org/obo/GO_0005704	
 http://purl.obolibrary.org/obo/GO_0005705	
+http://purl.obolibrary.org/obo/GO_0005712	
 http://purl.obolibrary.org/obo/GO_0005714	
 http://purl.obolibrary.org/obo/GO_0005715	
 http://purl.obolibrary.org/obo/GO_0005722	
@@ -139,6 +139,7 @@ http://purl.obolibrary.org/obo/GO_0030315
 http://purl.obolibrary.org/obo/GO_0030424	
 http://purl.obolibrary.org/obo/GO_0030425	
 http://purl.obolibrary.org/obo/GO_0030426	
+http://purl.obolibrary.org/obo/GO_0030478	
 http://purl.obolibrary.org/obo/GO_0030496	
 http://purl.obolibrary.org/obo/GO_0030864	
 http://purl.obolibrary.org/obo/GO_0030867	
@@ -247,6 +248,7 @@ http://purl.obolibrary.org/obo/GO_0097386
 http://purl.obolibrary.org/obo/GO_0097387	
 http://purl.obolibrary.org/obo/GO_0097422	
 http://purl.obolibrary.org/obo/GO_0097431	
+http://purl.obolibrary.org/obo/GO_0097433	
 http://purl.obolibrary.org/obo/GO_0097447	
 http://purl.obolibrary.org/obo/GO_0097512	
 http://purl.obolibrary.org/obo/GO_0097524	

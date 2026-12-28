@@ -2508,3 +2508,7 @@ PHENOTYPE:2002073	increased G1 to G0 transition	skos:broadMatch	UPHENO:0050930	G
 PHENOTYPE:2002073	increased G1 to G0 transition	skos:broadMatch	UPHENO:0055077	increased cellular process	semapv:LogicalReasoning
 PHENOTYPE:2002074	absent cell-cell fusion	skos:broadMatch	UPHENO:0034081	absent cellular process	semapv:LogicalReasoning
 PHENOTYPE:2002075	abnormal cell-cell fusion	semapv:crossSpeciesExactMatch	UPHENO:0049710	cell-cell fusion phenotype	semapv:LogicalReasoning
+PHENOTYPE:2002076	decreased resistance of organism to S-adenosyl-L-methionine	skos:broadMatch	UPHENO:0076332	decreased resistance of organism to chemical entity	semapv:LogicalReasoning
+PHENOTYPE:2002077	increased resistance of organism to ellipticine	skos:broadMatch	UPHENO:0076993	increased resistance of organism to chemical entity	semapv:LogicalReasoning
+PHENOTYPE:2002078	decreased resistance of organism to DL-ethionine	skos:broadMatch	UPHENO:0076332	decreased resistance of organism to chemical entity	semapv:LogicalReasoning
+PHENOTYPE:2002079	increased resistance of organism to neothyonidioside	skos:broadMatch	UPHENO:0076993	increased resistance of organism to chemical entity	semapv:LogicalReasoning

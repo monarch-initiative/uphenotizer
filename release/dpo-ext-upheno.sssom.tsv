@@ -12831,3 +12831,64 @@ PHENOTYPE:1003364	increased number of secretory vesicle	skos:broadMatch	UPHENO:0
 PHENOTYPE:1003365	abnormally decreased number of extracellular vesicle	skos:broadMatch	UPHENO:0046252	decreased number of cellular_component	semapv:LogicalReasoning
 PHENOTYPE:1003365	abnormally decreased number of extracellular vesicle	skos:broadMatch	UPHENO:0063787	decreased number of anatomical structure	semapv:LogicalReasoning
 PHENOTYPE:1003365	abnormally decreased number of extracellular vesicle	skos:broadMatch	UPHENO:0088540	number of anatomical enitites of type vesicle phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003366	abnormally increased number of embryonic/larval Malpighian tubule Type I cell	skos:broadMatch	UPHENO:0004791	renal tubule phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003366	abnormally increased number of embryonic/larval Malpighian tubule Type I cell	skos:broadMatch	UPHENO:0079539	increased number of cell	semapv:LogicalReasoning
+PHENOTYPE:1003367	abnormally increased number of embryonic/larval Malpighian tubule Type II cell	skos:broadMatch	UPHENO:0004791	renal tubule phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003367	abnormally increased number of embryonic/larval Malpighian tubule Type II cell	skos:broadMatch	UPHENO:0014325	increased number of mesoderm-derived structure	semapv:LogicalReasoning
+PHENOTYPE:1003367	abnormally increased number of embryonic/larval Malpighian tubule Type II cell	skos:broadMatch	UPHENO:0079539	increased number of cell	semapv:LogicalReasoning
+PHENOTYPE:1003368	abnormal scutoscutellar suture	skos:broadMatch	UPHENO:0002548	ectoderm-derived structure phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003368	abnormal scutoscutellar suture	skos:broadMatch	UPHENO:0002976	organ system subdivision phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003368	abnormal scutoscutellar suture	skos:broadMatch	UPHENO:0003025	subdivision of organism along main body axis phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003368	abnormal scutoscutellar suture	skos:broadMatch	UPHENO:0004064	integumental system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003369	abnormally increased number of cyst progenitor cell	skos:broadMatch	UPHENO:0002902	multi-tissue structure phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003369	abnormally increased number of cyst progenitor cell	skos:broadMatch	UPHENO:0002940	testis phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003369	abnormally increased number of cyst progenitor cell	skos:broadMatch	UPHENO:0014249	increased number of developing anatomical structure	semapv:LogicalReasoning
+PHENOTYPE:1003369	abnormally increased number of cyst progenitor cell	skos:broadMatch	UPHENO:0079248	increased number of anatomical entity in the male organism	semapv:LogicalReasoning
+PHENOTYPE:1003369	abnormally increased number of cyst progenitor cell	skos:broadMatch	UPHENO:0079539	increased number of cell	semapv:LogicalReasoning
+PHENOTYPE:1003370	abnormal chemosensory neuron	skos:broadMatch	UPHENO:0004523	nervous system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003370	abnormal chemosensory neuron	skos:broadMatch	UPHENO:0005069	chemosensory system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003370	abnormal chemosensory neuron	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003371	abnormal adult head sensillum	skos:broadMatch	UPHENO:0002844	head phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003371	abnormal adult head sensillum	skos:broadMatch	UPHENO:0002866	sense organ phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003371	abnormal adult head sensillum	skos:broadMatch	UPHENO:0003006	cell cluster organ phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003371	abnormal adult head sensillum	skos:broadMatch	UPHENO:0004523	nervous system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003372	abnormal central brain	skos:broadMatch	UPHENO:0003004	regional part of brain phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003373	abnormal mechanosensory neuron of leg campaniform sensillum	skos:broadMatch	UPHENO:0004494	sensory system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003373	abnormal mechanosensory neuron of leg campaniform sensillum	skos:broadMatch	UPHENO:0005116	peripheral nervous system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003373	abnormal mechanosensory neuron of leg campaniform sensillum	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003374	abnormal sensory neuron of haltere campaniform sensillum	skos:broadMatch	UPHENO:0004494	sensory system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003374	abnormal sensory neuron of haltere campaniform sensillum	skos:broadMatch	UPHENO:0005116	peripheral nervous system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003374	abnormal sensory neuron of haltere campaniform sensillum	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003375	abnormally decreased number of adult hemocyte	skos:broadMatch	UPHENO:0035160	decreased number of anatomical structure in the multicellular organism	semapv:LogicalReasoning
+PHENOTYPE:1003375	abnormally decreased number of adult hemocyte	skos:broadMatch	UPHENO:0080010	blood cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003375	abnormally decreased number of adult hemocyte	skos:broadMatch	UPHENO:0085371	decreased number of hematopoietic cell	semapv:LogicalReasoning
+PHENOTYPE:1003375	abnormally decreased number of adult hemocyte	skos:broadMatch	UPHENO:9002003	circulatory system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003376	abnormal adult sensory neuron	skos:broadMatch	UPHENO:0004494	sensory system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003376	abnormal adult sensory neuron	skos:broadMatch	UPHENO:0004523	nervous system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003376	abnormal adult sensory neuron	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003377	abnormally decreased number of embryonic/larval sensory neuron	skos:broadMatch	UPHENO:0004494	sensory system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003377	abnormally decreased number of embryonic/larval sensory neuron	skos:broadMatch	UPHENO:0075949	late embryo phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003377	abnormally decreased number of embryonic/larval sensory neuron	skos:broadMatch	UPHENO:0085291	decreased number of sensory neuron	semapv:LogicalReasoning
+PHENOTYPE:1003378	abnormally increased number of lateral transverse muscle	skos:broadMatch	UPHENO:0002963	anatomical system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003378	abnormally increased number of lateral transverse muscle	skos:broadMatch	UPHENO:0014351	increased number of multicellular anatomical structure	semapv:LogicalReasoning
+PHENOTYPE:1003379	abnormal ventral longitudinal muscle	skos:broadMatch	UPHENO:0002963	anatomical system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003380	abnormal dorsal longitudinal indirect flight muscle 45c	skos:broadMatch	UPHENO:0002963	anatomical system phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003380	abnormal dorsal longitudinal indirect flight muscle 45c	skos:broadMatch	UPHENO:0003025	subdivision of organism along main body axis phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003381	abnormal embryonic somatic muscle	skos:broadMatch	UPHENO:0003163	presumptive structure phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003381	abnormal embryonic somatic muscle	skos:broadMatch	UPHENO:0004482	primordium phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003382	abnormal somatic cell of embryonic/larval salivary gland	skos:broadMatch	UPHENO:0002548	ectoderm-derived structure phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003382	abnormal somatic cell of embryonic/larval salivary gland	skos:broadMatch	UPHENO:0002749	saliva-secreting gland phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003382	abnormal somatic cell of embryonic/larval salivary gland	skos:broadMatch	UPHENO:0002902	multi-tissue structure phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003382	abnormal somatic cell of embryonic/larval salivary gland	skos:broadMatch	UPHENO:0002976	organ system subdivision phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003382	abnormal somatic cell of embryonic/larval salivary gland	skos:broadMatch	UPHENO:0004481	foregut phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003382	abnormal somatic cell of embryonic/larval salivary gland	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003383	abnormally decreased number of somatic gonadal precursor cell	skos:broadMatch	UPHENO:0003163	presumptive structure phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003383	abnormally decreased number of somatic gonadal precursor cell	skos:broadMatch	UPHENO:0004482	primordium phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003383	abnormally decreased number of somatic gonadal precursor cell	skos:broadMatch	UPHENO:0035160	decreased number of anatomical structure in the multicellular organism	semapv:LogicalReasoning
+PHENOTYPE:1003383	abnormally decreased number of somatic gonadal precursor cell	skos:broadMatch	UPHENO:0063971	decreased number of embryonic structure	semapv:LogicalReasoning
+PHENOTYPE:1003383	abnormally decreased number of somatic gonadal precursor cell	skos:broadMatch	UPHENO:0076675	decreased number of cell	semapv:LogicalReasoning
+PHENOTYPE:1003384	abnormal chiasma	skos:broadMatch	UPHENO:0082548	cell nucleus phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003385	abnormal actin cap	skos:broadMatch	UPHENO:0006889	cellular_component phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003385	abnormal actin cap	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003386	abnormal dense body	skos:broadMatch	UPHENO:0006889	cellular_component phenotype	semapv:LogicalReasoning
+PHENOTYPE:1003386	abnormal dense body	skos:broadMatch	UPHENO:0086172	cell phenotype	semapv:LogicalReasoning
